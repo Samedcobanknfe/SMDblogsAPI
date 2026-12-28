@@ -6,6 +6,8 @@
 
 **GitHub Repository:** https://github.com/Samedcobanknfe/SMDblogsAPI
 
+> **Bağlantılı Proje Notu:** Bu REST API'nin türetildiği kişisel web sitesi (BPR201) projesi: https://github.com/Samedcobanknfe/SMDblogs
+
 ## Proje Yapısı
 
 ```text
