@@ -4,7 +4,7 @@
 
 **Hedef Kullanıcı:** Ne izleyeceğine karar vermek ve film/dizi değerlendirmelerini programatik olarak yönetmek isteyen istemciler ve geliştiriciler.
 
-**GitHub Repository:** *(Yeni repo açıldığında buraya eklenecek)*
+**GitHub Repository:** https://github.com/Samedcobanknfe/SMDblogsAPI
 
 ## Proje Yapısı
 
